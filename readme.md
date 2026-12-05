@@ -1,3 +1,2 @@
-## Welcome to Git!
-- This is coming from 'dev-moses"
+## Hello, Git
 - I am adding a new feature from 'feature-branch'
